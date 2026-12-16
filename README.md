@@ -1,6 +1,6 @@
 # Task Scheduler: G-Research Cambridge Coding Challenge
 
-Python scheduler for assigning tasks to processors in a multi-processor system, written for the G-Research Cambridge Coding Challenge at the University of Cambridge (October 2024).
+Python scheduler for assigning tasks to processors in a multi-processor system, written in a timed atmosphere for the G-Research Cambridge Coding Challenge at the University of Cambridge (October 2024).
 
 ## Approach
 - Scores every task-processor pairing by its expected reward.
